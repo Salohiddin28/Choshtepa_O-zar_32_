@@ -25,6 +25,12 @@ async def start_command(message: Message):
 async def avto_test(callback: CallbackQuery):
     await callback.message.answer("Siz So'ragan Avto_test!,\n\nhttp://t.me/pravaoluzbot/app")
     await callback.answer()
+
+@dp.message()
+async def get_group_id(message: Message):
+    print("Group ID:", message.chat.id)
+    print("Group title:", message.chat.title)
+
 async def main():
     start_scheduler()
     print("Bot muvaffaqiyatli ishga tushdi...")
