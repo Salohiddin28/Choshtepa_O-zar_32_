@@ -21,7 +21,7 @@ async def send_daily_message():
     except Exception as e:
         print(f"Xabar yuborishda xatolik: {e}")
 
-scheduler.add_job(send_daily_message, "cron", hour=7, minute=00)
+scheduler.add_job(send_daily_message, "cron", hour=7, minute=0)
 
 
 def start_scheduler():
